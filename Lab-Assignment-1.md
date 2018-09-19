@@ -14,13 +14,13 @@ In this lab assignment, we have worked on:
 4.	Programming for the hospital admission system
 5.	Programming a code which downloads the html webpage containing a table using Request library and then parsing the page using the beautifulsoup library.
 
-**Objectives:**
+**Objectives:** <br>
 Applying dictionaries, arrays, and iterations in strings for finding the first non-repeated characters in the string.<br>
 Applying splitting, reading, looping for the files in order to remove the content in file 1 which is inside file 2.<br>
 Applying subtraction rule to get list of students in one class.<br>
 Applying special built-in methods to create the Hospital Admission system.<br>
 
-**Approaches:**
+**Approaches:**<br>
 We used classes, constructors, inheritance and multiple inheritance and also created instances for all the classes and created a relationship between them in creating the hospital admission system.<br>
 We have downloaded the html webpage which contains a table and parsed it using beautifulsoup library.<br>
 
