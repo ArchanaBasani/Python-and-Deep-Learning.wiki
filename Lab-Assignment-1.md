@@ -4,8 +4,9 @@
 **Team ID: 5** <br>
 Partner 1: Archana Reddy Basani, Class ID: 5 <br>
 Partner 2: Sree Prathyusha Nomula, Class ID: 21 <br>
- [Youtube](https://youtu.be/GQObDvTZHPs)
-**Introduction:**
+ [Youtube](https://youtu.be/GQObDvTZHPs)<br>
+**Introduction:** <br>
+
 In this lab assignment, we have worked on:
 1.	Searching a string and finding the first non-repeated characters in the string
 2.	Removing the content in file1 which is inside file2
